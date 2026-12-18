@@ -24,9 +24,14 @@
       "date": "2026-12-17",
       "equity": 10000,
       "benchmark_price": 718.42
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 10000,
+      "benchmark_price": 726.42
     }
   ],
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "benchmark_start": {
     "date": "2026-12-10",
     "price": 705.58
