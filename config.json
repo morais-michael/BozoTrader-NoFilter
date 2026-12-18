@@ -11,7 +11,7 @@
   "ride_winners": true,
   "ride_max_days": 10,
   "max_positions": 5,
-  "use_market_filter": true,
+  "use_market_filter": false,
   "market_ma": 20,
   "market_lookback": 5,
   "benchmark": "SPY"
