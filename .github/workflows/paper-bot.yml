@@ -1,0 +1,38 @@
+name: paper-bot
+
+on:
+  schedule:
+    # GitHub cron is UTC. These two runs land at 3:30pm New York time in
+    # both summer (EDT) and winter (EST); the bot ignores the one that is
+    # outside its pre-close window.
+    - cron: "30 19 * * 1-5"
+    - cron: "30 20 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run bot
+        env:
+          APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+        run: python bot.py
+      - name: Save state back to the repo
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add state.json trades.csv 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "bot run $(date -u +%F)" && git push)

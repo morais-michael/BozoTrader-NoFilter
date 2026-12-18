@@ -1,0 +1,18 @@
+{
+  "universe": ["NVDA", "INTC", "BE", "PLTR", "MRVL", "HOOD", "COIN", "SHOP", "IONQ", "UBER"],
+  "start_capital": 10000,
+  "base_size_pct": 0.20,
+  "reinvest_frac": 0.50,
+  "drop": -0.05,
+  "take_profit": 0.03,
+  "max_hold_days": 5,
+  "early_profit_day": 3,
+  "stop_loss": 0.10,
+  "ride_winners": true,
+  "ride_max_days": 10,
+  "max_positions": 5,
+  "use_market_filter": true,
+  "market_ma": 20,
+  "market_lookback": 5,
+  "benchmark": "SPY"
+}
