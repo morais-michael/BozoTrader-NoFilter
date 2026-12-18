@@ -1,12 +1,9 @@
 name: paper-bot
 
+# Started only from outside: cron-job.org at 3:30 and 3:45pm New York time on
+# weekdays, or by hand with the "Run workflow" button. There is no GitHub
+# schedule here on purpose, because GitHub's scheduler often runs hours late.
 on:
-  schedule:
-    # GitHub cron is UTC. These two runs land at 3:30pm New York time in
-    # both summer (EDT) and winter (EST); the bot ignores the one that is
-    # outside its pre-close window.
-    - cron: "30 19 * * 1-5"
-    - cron: "30 20 * * 1-5"
   workflow_dispatch: {}
 
 permissions:
