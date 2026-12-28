@@ -8,8 +8,8 @@
       "entry_price": 32.63,
       "qty": 61.292981918,
       "cost": 1999.9899999843403,
-      "days_held": 1,
-      "last_price": 31.135,
+      "days_held": 2,
+      "last_price": 29.45,
       "riding": false
     },
     "MRVL": {
@@ -17,8 +17,8 @@
       "entry_price": 160.03,
       "qty": 12.497594201,
       "cost": 1999.98999998603,
-      "days_held": 1,
-      "last_price": 162.25,
+      "days_held": 2,
+      "last_price": 160.43,
       "riding": false
     }
   },
@@ -63,9 +63,14 @@
       "date": "2026-12-23",
       "equity": 9936.11,
       "benchmark_price": 733.02
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 9810.09,
+      "benchmark_price": 738.675
     }
   ],
-  "last_run": "2026-12-23",
+  "last_run": "2026-12-28",
   "benchmark_start": {
     "date": "2026-12-10",
     "price": 705.58
