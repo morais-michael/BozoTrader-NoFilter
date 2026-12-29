@@ -1,5 +1,5 @@
 {
-  "cash": 6000.02000002963,
+  "cash": 2000.0399889413766,
   "trade_size": 2000.0,
   "realized_pnl": 0.0,
   "positions": {
@@ -8,8 +8,8 @@
       "entry_price": 32.63,
       "qty": 61.292981918,
       "cost": 1999.9899999843403,
-      "days_held": 2,
-      "last_price": 29.45,
+      "days_held": 3,
+      "last_price": 31.86,
       "riding": false
     },
     "MRVL": {
@@ -17,8 +17,26 @@
       "entry_price": 160.03,
       "qty": 12.497594201,
       "cost": 1999.98999998603,
-      "days_held": 2,
-      "last_price": 160.43,
+      "days_held": 3,
+      "last_price": 159.61,
+      "riding": false
+    },
+    "HOOD": {
+      "entry_date": "2026-12-29",
+      "entry_price": 72.111347,
+      "qty": 27.734747642,
+      "cost": 1999.9900111696936,
+      "days_held": 0,
+      "last_price": 72.111347,
+      "riding": false
+    },
+    "COIN": {
+      "entry_date": "2026-12-29",
+      "entry_price": 96.16,
+      "qty": 20.798564891,
+      "cost": 1999.98999991856,
+      "days_held": 0,
+      "last_price": 96.16,
       "riding": false
     }
   },
@@ -68,9 +86,14 @@
       "date": "2026-12-28",
       "equity": 9810.09,
       "benchmark_price": 738.675
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 9946.65,
+      "benchmark_price": 736.22
     }
   ],
-  "last_run": "2026-12-28",
+  "last_run": "2026-12-29",
   "benchmark_start": {
     "date": "2026-12-10",
     "price": 705.58
